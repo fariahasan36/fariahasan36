@@ -11,10 +11,10 @@ I love learning new technologies, collaborating with teams, and contributing to 
 - 🎓 Currently enhancing my skills in **cloud computing, CI/CD, and modern frameworks**
 - 💻 Skilled in:
   - **Languages:** Java, C#, PHP, JavaScript, TypeScript, HTML, CSS  
-  - **Frameworks & Tools:** Grails, ASP.NET Core, Spring Boot, React, Vue.js, Entity Framework, REST API, LINQ, Windows, Linux, Mac OS   
+  - **Frameworks & Tools:** Grails, ASP.NET Core, Spring Boot, React, Next.js, Entity Framework, REST API, LINQ, Windows, Linux, Mac OS   
   - **Databases:** MySQL, PostgreSQL, SQL Server, Oracle, Redis, Firebase  
   - **DevOps & Cloud:** GitHub, GitLab, Azure, Jira, Agile, Firebase Cloud  
-  - **Testing & Security:** Postman, TDD, Jest, Parameterized Queries, Hibernate
+  - **Testing & Security:** Postman, TDD, Jest, Supertest, Parameterized Queries, Hibernate
 - 🌱 Always learning and improving through hands-on projects
 - 🤝 Eager to collaborate on innovative and community-driven projects
 
@@ -22,7 +22,7 @@ I love learning new technologies, collaborating with teams, and contributing to 
 
 ## 🔧 My Tech Toolbox
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,java,php,js,ts,html,css,react,vue,bootstrap,dotnet,spring,mysql,postgres,azure,git,github,vscode,linux,windows,mac" />
+  <img src="https://skillicons.dev/icons?i=cs,java,php,js,ts,html,css,react,next,bootstrap,dotnet,spring,mysql,postgres,azure,git,github,vscode,linux,windows,mac" />
 </p>
 
 ---
@@ -38,4 +38,4 @@ I love learning new technologies, collaborating with teams, and contributing to 
 - 🧑‍💻 [GitHub](https://github.com/fariahasan36)
 - ✉️ Email: faria1136@gmail.com  
 
-Thanks for stopping by! 😊
+Thanks for having a look! 😊
