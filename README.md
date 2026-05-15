@@ -33,9 +33,4 @@ I love learning new technologies, collaborating with teams, and contributing to 
 
 ---
 
-## 📫 Get in Touch
-- 💼 [LinkedIn](https://www.linkedin.com/in/fariahasan)  
-- 🧑‍💻 [GitHub](https://github.com/fariahasan36)
-- ✉️ Email: faria1136@gmail.com  
-
 Thanks for having a look! 😊
