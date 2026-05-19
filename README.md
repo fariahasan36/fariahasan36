@@ -2,19 +2,8 @@
 
 🚀 **Software Developer | Problem Solver | Tech Enthusiast**
 
-I’m passionate about building **user-friendly, scalable, and resilient technology solutions**.  
-I love learning new technologies, collaborating with teams, and contributing to projects that make a difference.
-
----
-
 ## 💡 About Me
-- 🎓 Currently enhancing my skills in **cloud computing, CI/CD, and modern frameworks**
-- 💻 Skilled in:
-  - **Languages:** Java, C#, PHP, JavaScript, TypeScript, HTML, CSS  
-  - **Frameworks & Tools:** Grails, ASP.NET Core, Spring Boot, React, Next.js, Entity Framework, REST API, LINQ, Windows, Linux, Mac OS   
-  - **Databases:** MySQL, PostgreSQL, SQL Server, Oracle, Redis, Firebase  
-  - **DevOps & Cloud:** GitHub, GitLab, Azure, Jira, Agile, Firebase Cloud  
-  - **Testing & Security:** Postman, TDD, Jest, Supertest, Parameterized Queries, Hibernate
+- 🎓 Currently enhancing my skills in **AI, cloud computing, CI/CD, and modern frameworks**
 - 🌱 Always learning and improving through hands-on projects
 - 🤝 Eager to collaborate on innovative and community-driven projects
 
